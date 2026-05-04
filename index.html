@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ShopPro | Tecnología</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🛒 ShopPro</div>
+    <nav>
+        <a href="#home">Inicio</a>
+        <a href="#features">Servicios</a>
+        <a href="#about">Nosotros</a>
+        <a href="#contact">Contacto</a>
+        <a href="#login" class="btn-nav">Login</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-box">
+        <h1>Compra tecnología como un profesional</h1>
+        <p>Experiencia rápida, moderna y segura 🚀</p>
+        <a href="#login" class="btn">Comenzar</a>
+    </div>
+</section>
+
+<section id="features" class="features-section">
+    <h2>Nuestros Servicios</h2>
+    <div class="features-container">
+        <div class="card-feature">
+            <h3>🔐 Seguridad</h3>
+            <p>Uso de Session Storage para proteger tu navegación.</p>
+        </div>
+        <div class="card-feature">
+            <h3>⚡ Rapidez</h3>
+            <p>Interfaz optimizada para una carga inmediata.</p>
+        </div>
+        <div class="card-feature">
+            <h3>🛒 Simplicidad</h3>
+            <p>Carrito dinámico y gestión de productos intuitiva.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="about-section">
+    <div class="about-box">
+        <h2>¿Quiénes somos?</h2>
+        <p>
+            ShopPro es una plataforma diseñada para replicar el flujo de una tienda moderna, 
+            enfocada en la gestión eficiente de datos en el lado del cliente.
+        </p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contacto</h2>
+    <div class="contact-container">
+        
+        <!-- Instagram -->
+        <div class="contact-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+            <span>@ShopPRO_Oficial</span>
+        </div>
+
+        <!-- WhatsApp -->
+        <div class="contact-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+            <span>+56 9 6655 6910</span>
+        </div>
+
+    </div>
+</section>
+
+<section id="login" class="login">
+    <div class="login-card">
+        <h2>Área de Clientes</h2>
+        <input type="text" id="user" placeholder="Usuario">
+        <input type="password" id="pass" placeholder="Contraseña">
+        <button onclick="login()">Ingresar</button>
+        <div class="hint">Acceso: <b>admin</b> / <b>1234</b></div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
