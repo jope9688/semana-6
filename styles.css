@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: rgba(2, 6, 23, 0.95);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.navbar nav { display: flex; gap: 20px; }
+.navbar a { color: white; text-decoration: none; font-weight: 500; }
+.btn-nav { background: #6366f1; padding: 8px 15px; border-radius: 5px; }
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e3a8a, #9333ea);
+    text-align: center;
+}
+.hero-box h1 { font-size: 3rem; margin-bottom: 10px; }
+.btn { background: white; color: #1e3a8a; padding: 12px 25px; text-decoration: none; border-radius: 30px; font-weight: bold; }
+
+/* SECCIONES GENERALES */
+.features-section, .about-section, .contact { padding: 80px 20px; text-align: center; }
+.features-container { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 30px; }
+.card-feature { background: #1e293b; padding: 30px; border-radius: 15px; width: 250px; }
+
+/* LOGIN */
+.login { background: #1e293b; padding: 100px 20px; }
+.login-card { 
+    background: white; 
+    color: #0f172a; 
+    padding: 40px; 
+    border-radius: 15px; 
+    width: 300px; 
+    margin: 0 auto; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px; 
+}
+.login-card input { padding: 12px; border: 1px solid #ddd; border-radius: 5px; }
+.login-card button { background: #6366f1; color: white; border: none; padding: 12px; border-radius: 5px; cursor: pointer; font-weight: bold; }
+.hint { font-size: 0.8rem; text-align: center; color: #666; }
+
+/* TIENDA */
+.store-container { padding: 100px 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; max-width: 1200px; margin: 0 auto; }
+.product-card { background: white; color: #0f172a; padding: 15px; border-radius: 15px; text-align: center; }
+.product-card img { width: 100%; height: 180px; object-fit: cover; border-radius: 10px; }
+.product-card button { background: #0f172a; color: white; border: none; padding: 10px 20px; border-radius: 5px; margin-top: 10px; cursor: pointer; }
+
+/* CARRITO */
+.cart-section { margin-top: 50px; background: #1e293b; padding: 30px; border-radius: 15px; max-width: 600px; margin-left: auto; margin-right: auto; }
+.cart-box { list-style: none; padding: 0; }
+.cart-box li { 
+    background: #0f172a; 
+    margin: 10px 0; 
+    padding: 15px; 
+    display: flex; 
+    justify-content: space-between; 
+    border-radius: 8px; 
+}
+.cart-box button { background: #ef4444; color: white; border: none; border-radius: 4px; padding: 5px 10px; cursor: pointer; }
+#empty-msg { color: #94a3b8; }
+
+/*CONTACTO*/
+
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center; /* Centra verticalmente icono y texto */
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.05); /* Un fondo sutil */
+    padding: 10px 20px;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.contact-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.contact-item img {
+    width: 30px;  /* Tamaño controlado del logo */
+    height: 30px; /* Asegura que sea cuadrado */
+    object-fit: contain;
+}
+
+.contact-item span {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
