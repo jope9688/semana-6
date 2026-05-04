@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ShopPro | Tienda</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🛒 ShopPro</div>
+    <div class="user-info">
+        <span id="welcome">Cargando...</span>
+        <button onclick="logout()" class="btn-logout">Cerrar Sesión</button>
+    </div>
+</header>
+
+<main class="store-container">
+    <h2>Catálogo de Productos</h2>
+    <div class="grid">
+        <div class="product-card">
+            <img src="https://images.pexels.com/photos/18105/pexels-photo.jpg">
+            <h3>Laptop Gamer</h3>
+            <button onclick="addProduct('Laptop Gamer')">Agregar</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.pexels.com/photos/3945654/pexels-photo-3945654.jpeg">
+            <h3>Joystick Pro</h3>
+            <button onclick="addProduct('Joystick Pro')">Agregar</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.pexels.com/photos/841228/pexels-photo-841228.jpeg">
+            <h3>Teclado Mecánico</h3>
+            <button onclick="addProduct('Teclado Mecánico')">Agregar</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.pexels.com/photos/1714208/pexels-photo-1714208.jpeg">
+            <h3>Monitor 4K</h3>
+            <button onclick="addProduct('Monitor 4K')">Agregar</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.pexels.com/photos/2582937/pexels-photo-2582937.jpeg">
+            <h3>Memoria RAM</h3>
+            <button onclick="addProduct('Memoria RAM')">Agregar</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.pexels.com/photos/3783471/pexels-photo-3783471.jpeg">
+            <h3>Micrófono Studio</h3>
+            <button onclick="addProduct('Micrófono Studio')">Agregar</button>
+        </div>
+    </div>
+
+    <section class="cart-section">
+        <h2>Tu Carrito</h2>
+        <ul id="cart" class="cart-box"></ul>
+        <div id="empty-msg">El carrito está vacío</div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
